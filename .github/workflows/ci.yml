@@ -1,0 +1,36 @@
+# Copyright (C) 2026 Manoel Augusto de Souza Serafim - Core Labs
+# SPDX-License-Identifier: AGPL-3.0-or-later
+
+name: CI
+
+on:
+  push:
+    branches: [stage, main]
+  pull_request:
+    branches: [stage, main]
+
+concurrency:
+  group: ci-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    name: Build Cortex-M4 firmware
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install toolchain
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y clang lld llvm make
+      - name: Build firmware images
+        run: |
+          make -C build clean
+          make -C build
+          test -s build/images/RDX.elf
+          test -s build/images/RDX.bin
+          test -s build/images/RDX.dump
+          test -s build/images/RDX.map

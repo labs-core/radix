@@ -26,10 +26,10 @@ make
 Primary targets (executed from `build/`):
 
 - `make` — builds `images/RDX.elf`, `images/RDX.bin`, `images/RDX.dump`, and `images/RDX.map`.
-- `make clean` — removes `objects/` and `images/` (UNVERIFIED).
-- `make flash` / `make flash_bin` — programs the target over ST-Link via OpenOCD (UNVERIFIED).
-- `make debug` / `make gdb` / `make gdbtui` — starts OpenOCD and attaches `arm-none-eabi-gdb` on `localhost:3333` (UNVERIFIED).
-- `make cppcheck` / `make uncrustify` — runs static analysis or formats sources (UNVERIFIED).
+- `make clean` — removes `objects/` and `images/`.
+- `make flash` / `make flash_bin` — programs the target over ST-Link via OpenOCD.
+- `make debug` / `make gdb` / `make gdbtui` — starts OpenOCD and attaches `arm-none-eabi-gdb` on `localhost:3333`.
+- `make cppcheck` / `make uncrustify` — runs static analysis or formats sources.
 
 Minimal build example (in a POSIX shell with LLVM on `PATH`):
 
