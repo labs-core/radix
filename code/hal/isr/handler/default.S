@@ -1,3 +1,7 @@
+/*
+ * Copyright (C) 2025-2026 Manoel Augusto de Souza Serafim - Core Labs
+ * SPDX-License-Identifier: AGPL-3.0-or-later
+ */
 /*******************************************************************************
  * @file       default.s
  * @brief      Default interrupt handler implementation for ARM Cortex-M processors.
