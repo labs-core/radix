@@ -5,9 +5,9 @@ name: CI
 
 on:
   push:
-    branches: [stage, main]
+    branches: [main]
   pull_request:
-    branches: [stage, main]
+    branches: [main]
 
 concurrency:
   group: ci-${{ github.workflow }}-${{ github.ref }}
