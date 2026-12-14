@@ -1,5 +1,9 @@
 # radix
 
+[![CI](https://github.com/labs-core/radix/actions/workflows/ci.yml/badge.svg)](https://github.com/labs-core/radix/actions/workflows/ci.yml)
+![Standard](https://img.shields.io/badge/C-C11%20%2B%20ARMv7E--M-blue)
+![License](https://img.shields.io/badge/license-AGPL--3.0--or--later-green)
+
 Bare-metal startup and runtime framework for ARM Cortex-M4 (STM32F411CEUx) in C11 and ARMv7E-M assembly.
 
 ## Purpose
